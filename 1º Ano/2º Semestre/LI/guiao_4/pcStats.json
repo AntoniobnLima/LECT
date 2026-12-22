@@ -1,0 +1,309 @@
+{
+    "stats": [
+        {
+            "time": 1745324226.4177063,
+            "numero_octetos": 5497632,
+            "processador(%)": 7.1
+        },
+        {
+            "time": 1745324227.4256983,
+            "numero_octetos": 5513452,
+            "processador(%)": 10.6
+        },
+        {
+            "time": 1745324228.4358284,
+            "numero_octetos": 5513638,
+            "processador(%)": 9.6
+        },
+        {
+            "time": 1745324229.4461932,
+            "numero_octetos": 5513638,
+            "processador(%)": 11.0
+        },
+        {
+            "time": 1745324230.4573612,
+            "numero_octetos": 5513638,
+            "processador(%)": 8.7
+        },
+        {
+            "time": 1745324231.4642816,
+            "numero_octetos": 5513638,
+            "processador(%)": 9.5
+        },
+        {
+            "time": 1745324232.4739132,
+            "numero_octetos": 5514047,
+            "processador(%)": 7.6
+        },
+        {
+            "time": 1745324233.4835157,
+            "numero_octetos": 5514047,
+            "processador(%)": 8.7
+        },
+        {
+            "time": 1745324234.4912162,
+            "numero_octetos": 5514047,
+            "processador(%)": 6.0
+        },
+        {
+            "time": 1745324235.5024507,
+            "numero_octetos": 5514047,
+            "processador(%)": 7.8
+        },
+        {
+            "time": 1745324236.511679,
+            "numero_octetos": 5514256,
+            "processador(%)": 5.5
+        },
+        {
+            "time": 1745324237.5201812,
+            "numero_octetos": 5516782,
+            "processador(%)": 6.1
+        },
+        {
+            "time": 1745324238.5295625,
+            "numero_octetos": 5516782,
+            "processador(%)": 5.9
+        },
+        {
+            "time": 1745324239.5384471,
+            "numero_octetos": 5516962,
+            "processador(%)": 8.3
+        },
+        {
+            "time": 1745324240.5472572,
+            "numero_octetos": 5516962,
+            "processador(%)": 10.9
+        },
+        {
+            "time": 1745324241.5570846,
+            "numero_octetos": 5516962,
+            "processador(%)": 8.3
+        },
+        {
+            "time": 1745324242.5646057,
+            "numero_octetos": 5517072,
+            "processador(%)": 7.6
+        },
+        {
+            "time": 1745324243.571174,
+            "numero_octetos": 5529503,
+            "processador(%)": 7.4
+        },
+        {
+            "time": 1745324244.5802581,
+            "numero_octetos": 5529785,
+            "processador(%)": 6.4
+        },
+        {
+            "time": 1745324245.58904,
+            "numero_octetos": 5533184,
+            "processador(%)": 8.7
+        },
+        {
+            "time": 1745324246.59948,
+            "numero_octetos": 5533685,
+            "processador(%)": 8.3
+        },
+        {
+            "time": 1745324247.6087537,
+            "numero_octetos": 5533685,
+            "processador(%)": 8.7
+        },
+        {
+            "time": 1745324248.6192749,
+            "numero_octetos": 5533685,
+            "processador(%)": 6.8
+        },
+        {
+            "time": 1745324249.6276066,
+            "numero_octetos": 5533685,
+            "processador(%)": 6.7
+        },
+        {
+            "time": 1745324250.6359396,
+            "numero_octetos": 5533685,
+            "processador(%)": 5.9
+        },
+        {
+            "time": 1745324251.6432357,
+            "numero_octetos": 5536151,
+            "processador(%)": 7.8
+        },
+        {
+            "time": 1745324252.6520984,
+            "numero_octetos": 5542966,
+            "processador(%)": 7.5
+        },
+        {
+            "time": 1745324253.6613421,
+            "numero_octetos": 5543048,
+            "processador(%)": 6.7
+        },
+        {
+            "time": 1745324254.669852,
+            "numero_octetos": 5543048,
+            "processador(%)": 6.8
+        },
+        {
+            "time": 1745324255.6807911,
+            "numero_octetos": 5543220,
+            "processador(%)": 7.2
+        },
+        {
+            "time": 1745324256.6944668,
+            "numero_octetos": 5549325,
+            "processador(%)": 6.5
+        },
+        {
+            "time": 1745324257.7094576,
+            "numero_octetos": 5549325,
+            "processador(%)": 7.1
+        },
+        {
+            "time": 1745324258.717568,
+            "numero_octetos": 5549325,
+            "processador(%)": 7.4
+        },
+        {
+            "time": 1745324259.7255375,
+            "numero_octetos": 5549325,
+            "processador(%)": 7.5
+        },
+        {
+            "time": 1745324260.737084,
+            "numero_octetos": 5549325,
+            "processador(%)": 6.4
+        },
+        {
+            "time": 1745324261.7490807,
+            "numero_octetos": 5549379,
+            "processador(%)": 7.9
+        },
+        {
+            "time": 1745324262.7576578,
+            "numero_octetos": 5549379,
+            "processador(%)": 9.8
+        },
+        {
+            "time": 1745324263.767321,
+            "numero_octetos": 5562540,
+            "processador(%)": 9.2
+        },
+        {
+            "time": 1745324264.7761455,
+            "numero_octetos": 5568269,
+            "processador(%)": 7.5
+        },
+        {
+            "time": 1745324265.784717,
+            "numero_octetos": 5568269,
+            "processador(%)": 9.8
+        },
+        {
+            "time": 1745324266.7939603,
+            "numero_octetos": 5568324,
+            "processador(%)": 8.2
+        },
+        {
+            "time": 1745324267.8066528,
+            "numero_octetos": 5568324,
+            "processador(%)": 6.5
+        },
+        {
+            "time": 1745324268.8157737,
+            "numero_octetos": 5568324,
+            "processador(%)": 7.6
+        },
+        {
+            "time": 1745324269.8249383,
+            "numero_octetos": 5568324,
+            "processador(%)": 6.9
+        },
+        {
+            "time": 1745324270.8338253,
+            "numero_octetos": 5568324,
+            "processador(%)": 7.5
+        },
+        {
+            "time": 1745324271.842872,
+            "numero_octetos": 5568434,
+            "processador(%)": 5.9
+        },
+        {
+            "time": 1745324272.8557577,
+            "numero_octetos": 5568434,
+            "processador(%)": 7.5
+        },
+        {
+            "time": 1745324273.8684642,
+            "numero_octetos": 5571904,
+            "processador(%)": 8.2
+        },
+        {
+            "time": 1745324274.8792267,
+            "numero_octetos": 5600625,
+            "processador(%)": 8.4
+        },
+        {
+            "time": 1745324275.8891292,
+            "numero_octetos": 5600924,
+            "processador(%)": 8.0
+        },
+        {
+            "time": 1745324276.898814,
+            "numero_octetos": 5601095,
+            "processador(%)": 7.1
+        },
+        {
+            "time": 1745324277.9093723,
+            "numero_octetos": 5601203,
+            "processador(%)": 6.9
+        },
+        {
+            "time": 1745324278.9181046,
+            "numero_octetos": 5601277,
+            "processador(%)": 7.1
+        },
+        {
+            "time": 1745324279.9268575,
+            "numero_octetos": 5601665,
+            "processador(%)": 6.5
+        },
+        {
+            "time": 1745324280.9524693,
+            "numero_octetos": 5602041,
+            "processador(%)": 7.0
+        },
+        {
+            "time": 1745324281.9607644,
+            "numero_octetos": 5606726,
+            "processador(%)": 6.6
+        },
+        {
+            "time": 1745324282.9703264,
+            "numero_octetos": 5612271,
+            "processador(%)": 7.3
+        },
+        {
+            "time": 1745324283.979192,
+            "numero_octetos": 5612345,
+            "processador(%)": 6.5
+        },
+        {
+            "time": 1745324284.9899123,
+            "numero_octetos": 5612517,
+            "processador(%)": 7.9
+        },
+        {
+            "time": 1745324286.0124242,
+            "numero_octetos": 5612517,
+            "processador(%)": 7.3
+        },
+        {
+            "time": 1745324287.0285766,
+            "numero_octetos": 5612517,
+            "processador(%)": 8.2
+        }
+    ]
+}
